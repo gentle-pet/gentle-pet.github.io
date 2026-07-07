@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GentlePet — free printable pet-care checklists</title>
+<meta name="description" content="Free printable pet-care checklists: puppy & kitten vaccination schedule, litter/kennel record, deworming & weight tracker, pet health card. And GentlePet — offline pet health app, one-time, no subscription.">
+<link rel="canonical" href="https://gentle-pet.github.io/free.html">
+<meta name="robots" content="noindex,follow">
+<meta property="og:title" content="Free printable pet-care checklists — GentlePet">
+<meta property="og:description" content="Print a puppy & kitten vaccination schedule, litter/kennel record, deworming & weight tracker, or pet health card — free, no sign-up.">
+<style>
+:root{--green:#2f7d5b;--green-d:#245f45;--teal:#1f7a72;--orange:#ef7f1e;--bg:#fbfaf7;--ink:#1b2b27;--muted:#5b6b66;--line:#e3e8e2;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:440px;margin:0 auto;padding:26px 18px 44px;min-height:100vh}
+.top{text-align:center;margin-bottom:18px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.01em;color:var(--green)}
+.logo .paw{margin-right:6px}
+.tag{color:var(--muted);font-size:14px;margin:4px 0 0}
+.lead{background:linear-gradient(135deg,var(--teal),var(--green-d));color:#eafaf7;border-radius:16px;padding:18px 18px;margin:14px 0 20px;text-align:center}
+.lead b{color:#fff;font-size:16px;display:block;margin-bottom:4px}
+.lead span{font-size:13.5px;color:#d6efe8}
+.sect{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700;margin:20px 4px 8px}
+a.item{display:flex;align-items:center;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:15px 16px;margin:9px 0;text-decoration:none;color:var(--ink);transition:transform .08s,box-shadow .08s}
+a.item:active{transform:scale(.99)}
+a.item .ic{width:34px;height:34px;flex:none;border-radius:9px;display:grid;place-items:center;font-size:18px;background:#eef6f0}
+a.item .t{flex:1}
+a.item .t b{display:block;font-size:15px;font-weight:700}
+a.item .t small{color:var(--muted);font-size:12.5px}
+a.item .ar{color:var(--muted);font-size:18px}
+a.app{background:var(--orange);border:0;color:#fff;justify-content:center;padding:17px;margin:16px 0 6px;box-shadow:0 8px 20px rgba(239,127,30,.35)}
+a.app .t{flex:0 1 auto;text-align:center}
+a.app .t b{font-size:16px;color:#fff}
+a.app .t small{color:#ffe9d4}
+.note{text-align:center;color:var(--muted);font-size:11.5px;margin-top:18px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="logo"><span class="paw">🐾</span>GentlePet</div>
+    <p class="tag">Offline pet health tracker &middot; one-time, no subscription</p>
+  </div>
+
+  <div class="lead">
+    <b>Free printable pet-care checklists</b>
+    <span>Print, fill in with your vet, done. No sign-up, no email.</span>
+  </div>
+
+  <div class="sect">Free printables</div>
+  <a class="item" href="https://gentle-pet.github.io/pet-vaccination-schedule.html">
+    <span class="ic">💉</span><span class="t"><b>Puppy &amp; kitten vaccination schedule</b><small>First-year, dogs &amp; cats</small></span><span class="ar">→</span>
+  </a>
+  <a class="item" href="https://gentle-pet.github.io/litter-kennel-health-record.html">
+    <span class="ic">🐕</span><span class="t"><b>Litter &amp; kennel health record</b><small>Whole litter or group on one sheet</small></span><span class="ar">→</span>
+  </a>
+  <a class="item" href="https://gentle-pet.github.io/pet-deworming-weight-tracker.html">
+    <span class="ic">⚖️</span><span class="t"><b>Deworming &amp; weight tracker</b><small>Log treatments &amp; weight over time</small></span><span class="ar">→</span>
+  </a>
+  <a class="item" href="https://gentle-pet.github.io/pet-health-card.html">
+    <span class="ic">🪪</span><span class="t"><b>Pet health card</b><small>One-page record for the vet or sitter</small></span><span class="ar">→</span>
+  </a>
+
+  <div class="sect">The app</div>
+  <a class="item app" id="appBtn" href="https://play.google.com/store/apps/details?id=com.gentlepet.app">
+    <span class="t"><b>Get GentlePet on Google Play</b><small>Offline &middot; one-time &middot; no subscription</small></span>
+  </a>
+
+  <p class="note">GentlePet is a record-keeping app, not a medical device. These printables are general guides for personal use — not veterinary advice. Always confirm vaccines and timing with your veterinarian.</p>
+</div>
+<script>
+// Tag the Play link with the source platform from ?p= (tiktok / ig / yt) for Play Console acquisition reporting.
+(function(){
+  var p = new URLSearchParams(location.search).get('p');
+  var src = ({tiktok:'tiktok',tt:'tiktok',ig:'instagram',insta:'instagram',instagram:'instagram',yt:'youtube',youtube:'youtube'})[(p||'').toLowerCase()] || 'bio';
+  var ref = encodeURIComponent('utm_source=' + src + '&utm_medium=social&utm_campaign=pilot');
+  var a = document.getElementById('appBtn');
+  a.href = 'https://play.google.com/store/apps/details?id=com.gentlepet.app&referrer=' + ref;
+})();
+</script>
+</body>
+</html>
